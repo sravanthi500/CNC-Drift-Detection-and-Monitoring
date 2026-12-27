@@ -1,4 +1,10 @@
 # CNC Machine Drift Detection & Monitoring (Random Forest V4)
+## 🚀 Live Dashboard
+
+Explore the deployed CNC Machine Drift Detection Dashboard:
+
+**[Open Live Dashboard](https://cnc-drift-detection-and-monitoring-n7wqxdn4zcxxwjwdhqnwvz.streamlit.app/)**
+
 
 A physics-informed machine learning framework and interactive **Streamlit monitoring dashboard** for detecting and classifying CNC machine drift conditions using operating-condition baselines, residual analysis, rolling-window features, and a frozen **Random Forest V4** classifier.
 
