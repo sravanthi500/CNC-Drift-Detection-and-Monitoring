@@ -10,6 +10,7 @@
 # ------------------------------------------------------------------------------
 /*
 !.gitignore
+!/README.md
 
 # Track canonical organized folders
 !/01_Data/
