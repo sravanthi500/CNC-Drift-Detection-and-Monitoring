@@ -1,0 +1,13 @@
+profile_id,run_id,fault_class,onset_time_seconds,first_stable_detection_seconds,detection_delay_seconds,pre_onset_false_alarms,status
+100,stress_profile_0_thermal,Thermal,1200,1223,23,13,Detected
+100,stress_profile_0_mechanical,Mechanical,1200,1241,41,13,Detected
+100,stress_profile_0_servo,Servo,1200,1200,0,13,Detected
+101,stress_profile_1_thermal,Thermal,1200,1224,24,0,Detected
+101,stress_profile_1_mechanical,Mechanical,1200,1230,30,0,Detected
+101,stress_profile_1_servo,Servo,1200,1200,0,0,Detected
+102,stress_profile_2_thermal,Thermal,1200,1219,19,0,Detected
+102,stress_profile_2_mechanical,Mechanical,1200,1229,29,0,Detected
+102,stress_profile_2_servo,Servo,1200,1200,0,0,Detected
+103,stress_profile_3_thermal,Thermal,1200,1222,22,3,Detected
+103,stress_profile_3_mechanical,Mechanical,1200,1236,36,3,Detected
+103,stress_profile_3_servo,Servo,1200,1200,0,3,Detected

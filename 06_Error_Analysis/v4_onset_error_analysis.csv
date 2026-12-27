@@ -1,0 +1,4 @@
+onset_region,samples,errors,accuracy
+After onset,18224,0,100.0
+Before onset,17760,64,99.63963963963964
+Near onset (+/- 60s),1936,228,88.22314049586777

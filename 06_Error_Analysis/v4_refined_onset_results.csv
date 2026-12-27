@@ -1,0 +1,7 @@
+label,onset_region,samples,errors,accuracy
+Mechanical,After onset,4556,0,100.0
+Mechanical,Near onset,244,139,43.0327868852459
+Servo,After onset,4556,0,100.0
+Servo,Near onset,244,1,99.59016393442623
+Thermal,After onset,4556,0,100.0
+Thermal,Near onset,244,88,63.934426229508205

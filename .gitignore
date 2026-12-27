@@ -1,0 +1,57 @@
+# ==============================================================================
+# CNC Machine Drift Detection (Random Forest V4 + Streamlit Dashboard)
+# Keeps all local V1/V2/V3 files and root-level duplicates safe on disk
+# while tracking only the clean, canonical V4 project for GitHub.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Ignore all root-level duplicates and obsolete V1/V2/V3 files
+# (includes cnc_baseline_models_v3.pkl ~148 MB which exceeds GitHub's 100 MB limit)
+# ------------------------------------------------------------------------------
+/*
+!.gitignore
+
+# Track canonical organized folders
+!/01_Data/
+!/02_Physics_Residuals/
+!/03_Model_Development/
+!/04_Version4_Final_Model/
+!/05_Validation_Results/
+!/06_Error_Analysis/
+!/07_Documentation/
+!/dashboard/
+
+# ------------------------------------------------------------------------------
+# 01_Data: Track ONLY the two canonical V4 datasets
+# ------------------------------------------------------------------------------
+/01_Data/*
+!/01_Data/cnc_multicondition_dataset.csv
+!/01_Data/cnc_stress_dataset_v4.csv
+
+# ------------------------------------------------------------------------------
+# 03_Model_Development: Track ONLY V4 data-generation scripts
+# (train_model_v4.py is already tracked in 04_Version4_Final_Model/)
+# ------------------------------------------------------------------------------
+/03_Model_Development/*
+!/03_Model_Development/generate_multicondition_data.py
+!/03_Model_Development/generate_stress_data_v4.py
+
+# ------------------------------------------------------------------------------
+# Global ignores (placed last so they apply inside all tracked folders)
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+.venv/
+venv/
+env/
+.env
+.env.*
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

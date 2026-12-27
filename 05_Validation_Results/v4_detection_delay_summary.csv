@@ -1,0 +1,4 @@
+fault_class,total_runs,detected_runs,mean_delay_seconds,median_delay_seconds,maximum_delay_seconds,pre_onset_false_alarms
+Mechanical,4,4,34.0,33.0,41,16
+Servo,4,4,0.0,0.0,0,16
+Thermal,4,4,22.0,22.5,24,16

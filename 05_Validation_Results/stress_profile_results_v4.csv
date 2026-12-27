@@ -1,0 +1,5 @@
+profile_id,accuracy_percent,healthy_false_alarm_percent
+100,98.78,0.88
+101,99.38,0.0
+102,99.51,0.0
+103,99.25,0.2
